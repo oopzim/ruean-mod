@@ -14,6 +14,7 @@ jobs:
           unzip -q mdk.zip -d mdk
           rm -rf mdk/src
           unzip -q ruean-mod-1.1.zip 'src/*' -d mdk
+          unzip -p ruean-mod-1.1.zip extra.gradle >> mdk/build.gradle || true
           cd mdk
           chmod +x gradlew
           ./gradlew build --no-daemon
